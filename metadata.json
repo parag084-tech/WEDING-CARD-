@@ -1,0 +1,6 @@
+{
+  "name": "Aarav & Diya — Gujarati Wedding Digital Invitation",
+  "description": "A modern royal Gujarati wedding digital invitation with live countdown, events timeline, instant-preview artwork gallery, calendar downloads, and WhatsApp RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
